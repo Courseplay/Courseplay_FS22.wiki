@@ -24,7 +24,9 @@ Well, our new course manager got ups and downs... The best part of it, it now re
 Other than save, load delete, it can also rename folders and courses. The usage is the downside a bit, but it works like this:
 1. Save a course -> Click on Save, click on the folder, enter the name.
 2. Load a course -> Choose the folder, click on Load course, click on the course.
+
 To delete, rename and move the course, you have to change the mode.
+
 1. Delete a course/folder -> click on Delete, click on the course or folder you want to delete (folders must be empty!).
 2. Rename a folder or course -> click on Rename, click on the course or folder you want to rename.
 3. Move a course -> click on Move, click on the course then click on the folder you want to put it in.
