@@ -16,19 +16,6 @@ Yes! Copy that code part below into a text file and save it as `VehicleConfigura
 ```<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <!--
 
-This file is used to customize Courseplay for specific vehicles and implements.
-
-Typically you'd include a vehicle/implement here if it needs some special treatment
-to work correctly with Courseplay. For instance, some implements are offset to the
-left or right side (like bale loaders), so when doing fieldwork, you want do drive
-on the left or right of the actual course so the bale loader's pickup is aligned
-with the course.
-
-This file is the global configuration coming with your copy of Courseplay. If you
-want your own vehicle config, you can create a file called
-vehicleConfigurations.xml in your modsSettings/Courseplay folder. Settings defined
-in that file will override the settings defined here.
-
 You can use the cpReadVehicleConfigurations console command to reload these files
 in-game.
 
