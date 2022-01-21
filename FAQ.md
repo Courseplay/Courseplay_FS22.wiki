@@ -1,7 +1,7 @@
 FAQ
 ### Will there be a HUD again?
 
-For now, no. There is a mini HUD in the work, but please, give us time, as there is a lot of other stuff to do now.
+We have now a mini HUD in Version 7.0.0.21, it will get expanded but only get the minimum required buttons/settings, but please, give us time, as there is a lot of other stuff to do now.
 The old HUD won't come back. It's code from the last decade and has dependencies on many ancient Courseplay functions we don't want to maintain forever.
         
 ### Will Multiplayer Support come back?
