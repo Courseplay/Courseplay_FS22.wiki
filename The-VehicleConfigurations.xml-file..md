@@ -70,6 +70,18 @@ You can define the following custom settings:
 	and the edge of the bale when the bale grabber is right where it should be to pick up the bale.
 	Courseplay will adjust this offset according to the bale's dimensions but you may want to add a little buffer.
 
+- raiseLate: boolean
+    The default behavior is to raise the implement when the front of the work area reaches the end of the row or
+    the field edge. This works great for rectangular shaped work areas but with other shapes (like a plow) it may
+    lead to unworked patches. With this setting true, Courseplay will wait until the end of the work area reaches
+    the field edge or row end before raising the implements.
+
+- lowerEarly: boolean
+    Similar to the above, the default behavior when starting to work is lower the implement when the back of the
+    work area reaches to row start/field edge. Setting this to true will make Courseplay lowere the implement as
+    soon as the the front reaches the row start/field edge, avoiding unworked patches with irregular implement
+    work areas such as a plow.
+
 -->
 <VehicleConfigurations>
 	<!--Example
