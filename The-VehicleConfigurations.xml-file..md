@@ -81,6 +81,10 @@ You can define the following custom settings:
     work area reaches to row start/field edge. Setting this to true will make Courseplay lowere the implement as
     soon as the the front reaches the row start/field edge, avoiding unworked patches with irregular implement
     work areas such as a plow.
+- modName: Name of the .zip file (without '.zip')
+    In case a Mod has the same .xml filename for the vehicle/implement, as a default giants vehicle/implement,
+    add the name of the .zip file to prevent conflicts. For example: "FS22_exampleMod".
+    Note: Only 2 of the same .xml files can be added.
 
 -->
 <VehicleConfigurations>
