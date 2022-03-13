@@ -4,7 +4,6 @@ In this file we set some necessary configurations for some tools, that will othe
 
 ### Wich settings are implemented right now?
 
-- noReverse
 - turnRadius
 - workingWidth
 - implementWheelAlwaysOnGround
@@ -31,10 +30,6 @@ You can define the following custom settings:
 - toolOffsetX: number
     Offset of the tool's centerline relative to the course, left +, right -.
     For example, if your tool is 2 meters right use "-2.0" here.
-
-- noReverse: boolean
-    This implement can't be reversed. Will not use any turn maneuvers which needs
-    reversing.
 
 - turnRadius: number
     Override the turn radius configured by the vehicle author or calculated by
@@ -91,7 +86,6 @@ You can define the following custom settings:
 	<!--Example
     <Vehicle name="vehiclefilename.xml"
 			 toolOffsetX="-2.4"
-			 noReverse="true"
 			 turnRadius = "3"
 			 workingWidth = "6"
 			 balerUnloadDistance="-3.8"
