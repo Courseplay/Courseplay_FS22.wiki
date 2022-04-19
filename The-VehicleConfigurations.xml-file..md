@@ -7,6 +7,11 @@ In this file we set some necessary configurations for some tools, that will othe
 - turnRadius
 - workingWidth
 - implementWheelAlwaysOnGround
+- noReverse
+- useVehicleSizeForMarkers
+- modName
+- raiseLate
+- lowerEarly
 
 ### Can I set my own configurations?
 
