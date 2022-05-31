@@ -3,7 +3,7 @@ FAQ
 ### What about all the other modes that are missing?
 
 Our main goal is the improvement of field work and the bale collector/wrapper at the moment.
-A few old modes are planned for the future, for example the bunker silo mode(mode 10).
+A few old modes are planned for the future, for example the bunker silo driver (mode 10).
         
 ### How does the Course Manager actually work? I can't load or delete a course!
 
