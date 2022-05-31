@@ -1,22 +1,9 @@
 FAQ
-### Will there be a HUD again?
 
-We have now a mini HUD in Version 7.0.0.21, it will get expanded but only get the minimum required buttons/settings, but please, give us time, as there is a lot of other stuff to do now.
-The old HUD won't come back. It's code from the last decade and has dependencies on many ancient Courseplay functions we don't want to maintain forever.
-        
-### Will Multiplayer Support come back?
-
-Yes! This is being worked on beside all the other stuff and for us, but we prefer to have the base Courseplay functionality nailed down than have a half-working MP. It is in testing in between all the other stuff that we do. Here as well, give us some time please 🙂
-    
 ### What about all the other modes that are missing?
 
-Our plan is to get field work up and running first. Then come the old mode 9 and 10, this time without requiring a course. 
-Mode 7, bale wrapping and collection will come back as well. This will later need some integration into Giants Transport System (and AutoDrive).
-For unloading combine, right now, only mode 3 is planned as a simple no course function. It'll look for a combine on the field and a trailer near the field, similar to combine self unload.
-
-### When I start Courseplay with H, AIVE is starting instead, what can I do?
-
-For now, open the AIVE Menu and turn off AIVE for that vehicle. We'll probably add a dedicated keyboard shortcut later like Ctrl + H to start Courseplay jobs.
+Our main goal is the improvement of field work and the bale collector/wrapper at the moment.
+A few old modes are planned for the future, for example the bunker silo mode(mode 10).
         
 ### How does the Course Manager actually work? I can't load or delete a course!
 
@@ -36,6 +23,3 @@ As you notice, you have to select the course or folder after you clicked on the 
 
 AutoDrive will unload a combine only if it opens its pipe. So make sure you set 'always unfold pipe' option for the combine to make this work. We are working together with the AutoDrive devs to integrate CP and AD better.
         
-### I just loaded my savegame, how can I continue the fieldwork ?
-
-Right now, you just jump into the vehicle with the course, driving at the position where you want to continue and press H. It works the same way when just stop your helper with H, you can always continue the work with pressing H again.
