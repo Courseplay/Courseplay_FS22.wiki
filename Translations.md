@@ -8,11 +8,13 @@ Firstly thanks to every translator, who sent in translations and helped all of u
 * These files will be formated on a push to a branch automatically 
   and you will have to pull the automated changes after the commit.
 * Special characters:
+  `
   * < (less-than) | &#60; or &lt;
   * > (greater-than) | &#62; or  &gt;
   * & (ampersand) | &#38;
   * ' (apostrophe or single quote) | &#39;
   * " (double-quote) | &#34;
+  `
 
 **Developers**
 
