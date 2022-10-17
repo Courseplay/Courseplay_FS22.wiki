@@ -12,6 +12,8 @@ In this file we set some necessary configurations for some tools, that will othe
 - modName
 - raiseLate
 - lowerEarly
+- toolOffsetX
+- baleCollectorOffset
 
 ### Can I set my own configurations?
 
