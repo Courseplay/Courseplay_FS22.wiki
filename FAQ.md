@@ -19,7 +19,3 @@ To delete, rename and move the course, you have to change the mode.
 3. Move a course -> click on Move, click on the course then click on the folder you want to put it in.
 As you notice, you have to select the course or folder after you clicked on the action. Yes we noticed as well, it's a bit clumsy now, but we'll try to streamline it a bit.
         
-### Why unloading with AutoDrive does not work?
-
-AutoDrive will unload a combine only if it opens its pipe. So make sure you set 'always unfold pipe' option for the combine to make this work. We are working together with the AutoDrive devs to integrate CP and AD better.
-        
