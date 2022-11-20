@@ -18,4 +18,11 @@ To delete, rename and move the course, you have to change the mode.
 2. Rename a folder or course -> click on Rename, click on the course or folder you want to rename.
 3. Move a course -> click on Move, click on the course then click on the folder you want to put it in.
 As you notice, you have to select the course or folder after you clicked on the action. Yes we noticed as well, it's a bit clumsy now, but we'll try to streamline it a bit.
+
+### Courseplay hud isn't opening with a right mouse click
+
+1) Make sure the ``gamepad friendly hud`` is disabled in the global courseplay settings.
+2) Check if the vehicle setting ``open hud with mouse`` is active.
+3) Lastly make sure the autodrive editor mode is deactivated, if the mod is installed.
+
         
