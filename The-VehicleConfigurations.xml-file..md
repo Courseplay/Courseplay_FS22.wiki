@@ -30,16 +30,6 @@ Yes! Copy that code part below into a text file and save it as `VehicleConfigura
 ```<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <!--
 
-You can use the cpReadVehicleConfigurations console command to reload these files
-in-game.
-
-Custom settings are listed per vehicle, the vehicle is identified by its XML file
-name (you can find this in the game's folder under data/vehicles/<make>/<model>/
-
-A vehicle may have multiple implements attached. If multiple implements have the
-same attribute defined here, Courseplay just uses the first value it finds, which
-can be any of the multiple values.
-
 You can define the following custom settings:
 
 - toolOffsetX: number
@@ -84,6 +74,9 @@ You can define the following custom settings:
 	and the edge of the bale when the bale grabber is right where it should be to pick up the bale.
 	Courseplay will adjust this offset according to the bale's dimensions but you may want to add a little buffer.
 
+- disableUnfolding: boolean
+    Deactivates the unfolding of the implement for fieldwork or bale finder.
+
 - raiseLate: boolean
     The default behavior is to raise the implement when the front of the work area reaches the end of the row or
     the field edge. This works great for rectangular shaped work areas but with other shapes (like a plow) it may
@@ -102,10 +95,23 @@ You can define the following custom settings:
     are derived from the AI markers or from the work areas. If useVehicleSizeForMarkers is true, we simply place
     the front marker on the front of the vehicle, the back marker on the back if there is no AI marker or work area.
 
+- armMovingToolIx: number
+	Overrides the automatic selection of a moving tool for example for the shield controller of a snowcat.
+	Used to control the target height.
+
+- movingToolIx: number
+	Overrides the automatic selection of a moving tool for example for the shield controller of a snowcat.
+	Used to control the target tilt.
+
 - modName: Name of the .zip file (without '.zip')
     In case a Mod has the same .xml filename for the vehicle/implement, as a default giants vehicle/implement,
     add the name of the .zip file to prevent conflicts. For example: "FS22_exampleMod".
     Note: Only 2 of the same .xml files can be added.
+
+- ignoreBaleCollisionForward: boolean
+    Ignore bales detected by the forward-looking proximity controller if any implement has this set to true.
+    This can be set for bale pushers to prevent the Courseplay driver stopping when a bale is blocking the way.
+
 -->
 <VehicleConfigurations>
 	<!--Example
