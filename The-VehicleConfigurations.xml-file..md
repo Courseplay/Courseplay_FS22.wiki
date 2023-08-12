@@ -14,6 +14,14 @@ In this file we set some necessary configurations for some tools, that will othe
 - lowerEarly
 - toolOffsetX
 - baleCollectorOffset
+- disableUnfolding
+- raiseLate
+- lowerEarly
+- useVehicleSizeForMarkers
+- armMovingToolIx
+- movingToolIx
+- modName
+- ignoreBaleCollisionForward
 
 ### Can I set my own configurations?
 
