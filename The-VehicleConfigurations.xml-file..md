@@ -20,7 +20,6 @@ In this file we set some necessary configurations for some tools, that will othe
 - useVehicleSizeForMarkers
 - armMovingToolIx
 - movingToolIx
-- modName
 - ignoreBaleCollisionForward
 
 ### Can I set my own configurations?
@@ -103,11 +102,6 @@ You can define the following custom settings:
 	Overrides the automatic selection of a moving tool for example for the shield controller of a snowcat.
 	Used to control the target tilt.
 
-- modName: Name of the .zip file (without '.zip')
-    In case a Mod has the same .xml filename for the vehicle/implement, as a default giants vehicle/implement,
-    add the name of the .zip file to prevent conflicts. For example: "FS22_exampleMod".
-    Note: Only 2 of the same .xml files can be added.
-
 - ignoreBaleCollisionForward: boolean
     Ignore bales detected by the forward-looking proximity controller if any implement has this set to true.
     This can be set for bale pushers to prevent the Courseplay driver stopping when a bale is blocking the way.
@@ -123,7 +117,14 @@ You can define the following custom settings:
 			 directionNodeOffsetZ="-0.705"
 			 implementWheelAlwaysOnGround = "true"
 			 ignoreCollisionBoxesWhenFolded="true"
-			 baleCollectorOffset="1.5"			 
+			 baleCollectorOffset="1.5"
+			 disableUnfolding="true"
+			 raiseLate="true"
+			 lowerEarly="true"
+			 useVehicleSizeForMarkers="true"
+			 armMovingToolIx="2"
+			 movingToolIx="1"
+			 ignoreBaleCollisionForward="true"
     />
 	-->
 </VehicleConfigurations>```
