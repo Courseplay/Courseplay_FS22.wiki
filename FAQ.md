@@ -2,9 +2,9 @@ FAQ
 
 ### What about all the other modes that are missing?
 
-Our main goal is the improvement of field work and the bale collector/wrapper at the moment.
-A few old modes are planned for the future, for example the bunker silo driver (mode 10).
-        
+Courseplay for Farming Simulator 22 doesn't support driving on the street, like the old versions.
+For this you can use the mod AutoDrive or the giants helper, which is intergrated with cp.
+
 ### How does the Course Manager actually work? I can't load or delete a course!
 
 Well, our new course manager got ups and downs... The best part of it, it now reflects the actual file structure on your disk (Path: ...\My Games\FarmingSimulator2022\modSettings\FS22_Courseplay\Courses\<Map>\...).
@@ -25,4 +25,8 @@ As you notice, you have to select the course or folder after you clicked on the 
 2) Check if the vehicle setting ``open hud with mouse`` is active.
 3) Lastly make sure the autodrive editor mode is deactivated, if the mod is installed.
 
-        
+### Any setting is missing in the course generator or another setting window
+
+Make sure you have activated the "Expert mode" in the global setting menu.
+
+![fsScreen_2023_12_23_12_03_03](https://github.com/Courseplay/Courseplay_FS22/assets/58079399/2bf56997-213f-4e96-a2bf-f6e3f09a655c)
