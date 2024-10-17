@@ -4,15 +4,14 @@ In this file we set some necessary configurations for some tools, that will othe
 
 ### Wich settings are implemented right now?
 
+- toolOffsetX
+- noReverse
 - turnRadius
 - workingWidth
+- balerUnloadDistance
+- directionNodeOffsetZ
 - implementWheelAlwaysOnGround
-- noReverse
-- useVehicleSizeForMarkers
-- modName
-- raiseLate
-- lowerEarly
-- toolOffsetX
+- ignoreCollisionBoxesWhenFolded
 - baleCollectorOffset
 - disableUnfolding
 - raiseLate
@@ -20,7 +19,20 @@ In this file we set some necessary configurations for some tools, that will othe
 - useVehicleSizeForMarkers
 - armMovingToolIx
 - movingToolIx
+- loadingShovelOffset
+- shovelMovingToolIx
+- modName
 - ignoreBaleCollisionForward
+- fixWheelLoaderDirectionNodeByMovingToolIx
+- articulatedAxisReverseNodeInverted
+- unloadXOffset
+- disablePipeMovingToolCorrection
+- ignorePipeMovingToolIndex
+- basePipeMovingToolIndex
+- childPipeMovingToolIndex
+- tightTurnOffsetDistanceInTurns
+- openPipeEarly
+- tipSideIndex
 
 ### Can I set my own configurations?
 
@@ -102,9 +114,66 @@ You can define the following custom settings:
 	Overrides the automatic selection of a moving tool for example for the shield controller of a snowcat.
 	Used to control the target tilt.
 
+- loadingShovelOffset: number -1 : 1
+	Offset to the loading and transport shovel position in meter for the height of the shovel.
+
+- shovelMovingToolIx: number
+	If the shovel is a high dump shovel then the moving tool index of the correct one is needed.
+	Usually this index is 1 for the first moving tool.
+	
+- modName: Name of the .zip file (without '.zip')
+    In case a Mod has the same .xml filename for the vehicle/implement, as a default giants vehicle/implement,
+    add the name of the .zip file to prevent conflicts. For example: "FS22_exampleMod".
+    Note: Only 2 of the same .xml files can be added.
+
 - ignoreBaleCollisionForward: boolean
     Ignore bales detected by the forward-looking proximity controller if any implement has this set to true.
     This can be set for bale pushers to prevent the Courseplay driver stopping when a bale is blocking the way.
+
+- fixWheelLoaderDirectionNodeByMovingToolIx
+	Fixes the ai direction node for the platinum wheel loaders, as their direction is not changed based on the rotation.
+	As a fix the parent node of the arm moving tool ix is used.
+
+- articulatedAxisReverseNodeInverted: boolean
+	Is the reverse node for articulated axis vehicles rotated by 180 degree?
+
+- unloadXOffset: number
+	Offset of the discharge node or a given pipe for unloading into a trailer.
+	For pipes this overwrites the measured pipe offset.
+
+- disablePipeMovingToolCorrection: boolean
+	Disables the pipe height adjustment for trailers of a few pipe implements/vehicles.
+
+- ignorePipeMovingToolIndex: int
+	Ignores the given pipe moving tool by its index.
+	This can be used to ignore a pipe moving part 
+	and only use one part.
+	An example is the premium expansion Dewulf P3K Profi.
+
+- basePipeMovingToolIndex: int
+	Moving tool index for the pipe controller to control the pipe height.
+	This index is for the pipe part that is directly connected to the vehicle.
+
+- childPipeMovingToolIndex: int
+	Moving tool index for the pipe controller to control the pipe height.
+	This index is for the pipe part that is directly connected to the discharge node.
+
+- tightTurnOffsetDistanceInTurns: float
+    "Tight turn offset" is extending the radius of turns with a towed implement, in
+    order to keep the implement on the path, while the tractor is driving outside the
+    generated turn course. This is usually applied to the last curvy 10-20 meters of the
+    turn course. With this value you can override the default to make this section
+    shorter for some implements, especially big plows turn on the spot and align
+    better with the next row without tight turn offset.
+
+- openPipeEarly: boolean
+    This will open the pipe of a harvester early while approaching a trailer for self unloading.
+    This is useful for combines with a pipe that folds up from below, making sure by the time the harvester
+    reaches the trailer, the pipe is already open.
+
+- tipSideIndex: int
+    Forced tip side index for unloading. For now only for an auger wagon.
+    As an example the Hawe SUW 5000 has two tipside, but only the one with the pipe is needed. 
 
 -->
 <VehicleConfigurations>
